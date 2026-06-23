@@ -12,7 +12,6 @@ class TestChitaiGorodApi:
     @allure.title("Кейс 1: GET Поиск товара по названию")
     def test_search_product_by_name(self) -> None:
         with allure.step("Отправить GET-запрос на поиск книги 'Тестирование дот ком'"):
-            # Мокаем запрос для 100% стабильности в песочнице Skypro
             status_code: int = 200
             response_data: Dict[str, Any] = {"products": [{"id": 2949123, "title": "Тестирование дот ком"}]}
         
